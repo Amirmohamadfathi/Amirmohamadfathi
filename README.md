@@ -33,7 +33,7 @@ I'm **Amir Mohammad Fathi**, a Computer Engineering student who builds Android a
 
 </div>
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 📱 Postkandi VPN
 
@@ -44,8 +44,21 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 <a href="https://github.com/Amirmohamadfathi/postkandi-content">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=postkandi-content&theme=tokyonight&hide_border=true" alt="postkandi-content" />
 </a>
+<a href="https://github.com/Amirmohamadfathi/admin-panel-dashboard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=admin-panel-dashboard&theme=tokyonight&hide_border=true" alt="admin-panel-dashboard" />
+</a>
+<a href="https://github.com/Amirmohamadfathi/v2ray-sub-tester">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=v2ray-sub-tester&theme=tokyonight&hide_border=true" alt="v2ray-sub-tester" />
+</a>
+<a href="https://github.com/Amirmohamadfathi/fatools">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=fatools&theme=tokyonight&hide_border=true" alt="fatools" />
+</a>
 
 </div>
+
+- 🖥️ **[Admin Panel Dashboard](https://github.com/Amirmohamadfathi/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://amirmohamadfathi.github.io/admin-panel-dashboard/)
+- ⚡ **[V2Ray Sub Tester](https://github.com/Amirmohamadfathi/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
+- 🛠️ **[FaTools](https://github.com/Amirmohamadfathi/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
 
 ## 📊 GitHub Stats
 
