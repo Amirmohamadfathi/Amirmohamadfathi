@@ -53,12 +53,16 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 <a href="https://github.com/Amirmohamadfathi/fatools">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=fatools&theme=tokyonight&hide_border=true" alt="fatools" />
 </a>
+<a href="https://github.com/Amirmohamadfathi/qr-code-generator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=qr-code-generator&theme=tokyonight&hide_border=true" alt="qr-code-generator" />
+</a>
 
 </div>
 
 - 🖥️ **[Admin Panel Dashboard](https://github.com/Amirmohamadfathi/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://amirmohamadfathi.github.io/admin-panel-dashboard/)
 - ⚡ **[V2Ray Sub Tester](https://github.com/Amirmohamadfathi/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
 - 🛠️ **[FaTools](https://github.com/Amirmohamadfathi/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
+- 🔳 **[QR Code Generator](https://github.com/Amirmohamadfathi/qr-code-generator)** — bilingual (EN/FA) QR generator for URLs, Wi-Fi, email, phone, SMS and vCards · [Live demo](https://amirmohamadfathi.github.io/qr-code-generator/)
 
 ## 📊 GitHub Stats
 
