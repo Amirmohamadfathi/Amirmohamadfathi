@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Amirmohamadfathi&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=hell-developer&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
 <a href="https://t.me/postkandi_vpn"><img src="https://img.shields.io/badge/Telegram-@postkandi__vpn-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <img src="https://img.shields.io/badge/Tehran-Iran-ff6b6b?style=flat&logo=googlemaps&logoColor=white" alt="Tehran, Iran" />
 
@@ -41,34 +41,34 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 
 <div align="center">
 
-<a href="https://github.com/Amirmohamadfathi/admin-panel-dashboard">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=admin-panel-dashboard&theme=tokyonight&hide_border=true" alt="admin-panel-dashboard" />
+<a href="https://github.com/hell-developer/admin-panel-dashboard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=admin-panel-dashboard&theme=tokyonight&hide_border=true" alt="admin-panel-dashboard" />
 </a>
-<a href="https://github.com/Amirmohamadfathi/v2ray-sub-tester">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=v2ray-sub-tester&theme=tokyonight&hide_border=true" alt="v2ray-sub-tester" />
+<a href="https://github.com/hell-developer/v2ray-sub-tester">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=v2ray-sub-tester&theme=tokyonight&hide_border=true" alt="v2ray-sub-tester" />
 </a>
-<a href="https://github.com/Amirmohamadfathi/fatools">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=fatools&theme=tokyonight&hide_border=true" alt="fatools" />
+<a href="https://github.com/hell-developer/fatools">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=fatools&theme=tokyonight&hide_border=true" alt="fatools" />
 </a>
-<a href="https://github.com/Amirmohamadfathi/qr-code-generator">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirmohamadfathi&repo=qr-code-generator&theme=tokyonight&hide_border=true" alt="qr-code-generator" />
+<a href="https://github.com/hell-developer/qr-code-generator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=qr-code-generator&theme=tokyonight&hide_border=true" alt="qr-code-generator" />
 </a>
 
 </div>
 
-- 🖥️ **[Admin Panel Dashboard](https://github.com/Amirmohamadfathi/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://amirmohamadfathi.github.io/admin-panel-dashboard/)
-- ⚡ **[V2Ray Sub Tester](https://github.com/Amirmohamadfathi/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
-- 🛠️ **[FaTools](https://github.com/Amirmohamadfathi/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
-- 🔳 **[QR Code Generator](https://github.com/Amirmohamadfathi/qr-code-generator)** — bilingual (EN/FA) QR generator for URLs, Wi-Fi, email, phone, SMS and vCards · [Live demo](https://amirmohamadfathi.github.io/qr-code-generator/)
+- 🖥️ **[Admin Panel Dashboard](https://github.com/hell-developer/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://amirmohamadfathi.github.io/admin-panel-dashboard/)
+- ⚡ **[V2Ray Sub Tester](https://github.com/hell-developer/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
+- 🛠️ **[FaTools](https://github.com/hell-developer/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
+- 🔳 **[QR Code Generator](https://github.com/hell-developer/qr-code-generator)** — bilingual (EN/FA) QR generator for URLs, Wi-Fi, email, phone, SMS and vCards · [Live demo](https://amirmohamadfathi.github.io/qr-code-generator/)
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Amirmohamadfathi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=Amirmohamadfathi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=hell-developer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=hell-developer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirmohamadfathi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hell-developer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
@@ -77,9 +77,9 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amirmohamadfathi/Amirmohamadfathi/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amirmohamadfathi/Amirmohamadfathi/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Amirmohamadfathi/Amirmohamadfathi/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hell-developer/hell-developer/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hell-developer/hell-developer/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hell-developer/hell-developer/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
