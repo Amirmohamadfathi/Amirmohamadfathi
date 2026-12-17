@@ -1,27 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,18,19&height=210&section=header&text=Amir%20Mohammad%20Fathi&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Android%20Developer&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,18,19&height=210&section=header&text=AF%20Developer&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Android%20Developer&descAlignY=60&descSize=16" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Android+Developer;Building+Postkandi+VPN;Open-Source+Enthusiast;Kotlin+%7C+Python+%7C+Networking" alt="Typing SVG" />
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Amirmohamadfathi&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
-<a href="https://t.me/amiir_fathi"><img src="https://img.shields.io/badge/Telegram-@amiir__fathi-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://t.me/postkandi_vpn"><img src="https://img.shields.io/badge/Telegram-@postkandi__vpn-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <img src="https://img.shields.io/badge/Tehran-Iran-ff6b6b?style=flat&logo=googlemaps&logoColor=white" alt="Tehran, Iran" />
 
 </div>
 
 ## 👋 About Me
 
-I'm **Amir Mohammad Fathi**, a Computer Engineering student who builds Android apps and open-source tools — with a focus on networking software that keeps working on real-world connections.
+I'm **AF Developer**, a Computer Engineering student who builds Android apps and open-source tools — with a focus on networking software that keeps working on real-world connections.
 
 - 🎓 **Computer Engineering** student based in Tehran, Iran
 - 📱 Currently building **Postkandi VPN** — a Persian Android VPN client with a live village page (photos + weather that update without an app release)
 - 🔐 Interested in **VPN clients, networking tools and open-source software**
 - 🌱 Learning and building with **Kotlin, Android and Python**
 - 🏔️ From **Postkandi**, a small village in Ardabil Province, Iran
-- 📫 Reach me on Telegram: [@amiir_fathi](https://t.me/amiir_fathi)
+- 📫 Reach me on Telegram: [@postkandi_vpn](https://t.me/postkandi_vpn)
 
 دانشجوی مهندسی کامپیوتر؛ سازنده اپ اندروید و علاقه‌مند به نرم‌افزارهای متن‌باز و ابزارهای شبکه.
 
