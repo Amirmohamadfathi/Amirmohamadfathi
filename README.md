@@ -56,10 +56,10 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 
 </div>
 
-- 🖥️ **[Admin Panel Dashboard](https://github.com/hell-developer/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://amirmohamadfathi.github.io/admin-panel-dashboard/)
+- 🖥️ **[Admin Panel Dashboard](https://github.com/hell-developer/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://hell-developer.github.io/admin-panel-dashboard/)
 - ⚡ **[V2Ray Sub Tester](https://github.com/hell-developer/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
 - 🛠️ **[FaTools](https://github.com/hell-developer/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
-- 🔳 **[QR Code Generator](https://github.com/hell-developer/qr-code-generator)** — bilingual (EN/FA) QR generator for URLs, Wi-Fi, email, phone, SMS and vCards · [Live demo](https://amirmohamadfathi.github.io/qr-code-generator/)
+- 🔳 **[QR Code Generator](https://github.com/hell-developer/qr-code-generator)** — bilingual (EN/FA) QR generator for URLs, Wi-Fi, email, phone, SMS and vCards · [Live demo](https://hell-developer.github.io/qr-code-generator/)
 
 ## 📊 GitHub Stats
 
